@@ -1,7 +1,7 @@
 ## Sujet
 **Berep bi**
 ## Equipe
-
+![ok](https://fr.dreamstime.com/photo-stock-%C3%A9quipe-image7978840)
 ## La description
 Berep bi une application qui permet aux voyageurs de suivre en temps réel le trajet de leur bus, de le localiser, de prévoir son arrivée à l'arrêt de leur choix et des forums de discussions pour permettre aux voyageurs de donner des Informations instantanées sur la qualité de conduite du chauffeur ou sur la trajectoire qu'emprunte la ligne de transport.
 ## Proposition d'idée
