@@ -10,3 +10,4 @@ Berep bi une application qui permet aux voyageurs de suivre en temps réel le tr
 * [Calendrier](https://calendar.google.com/calendar/r?cid=OXUwZHJsYXZnYTloY2RiaTkxcTNvcG81OWtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 ## Carnet de produit
 * [Poduit Backlog](https://docs.google.com/spreadsheets/d/1NgknyqXva7BKmyaLQFCeTj-WVXe1LCThY8ICEA4PhHA/edit#gid=8)
+## Architecture et design
