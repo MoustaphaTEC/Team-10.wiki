@@ -8,5 +8,5 @@ Berep bi une application qui permet aux voyageurs de suivre en temps réel le tr
 * [Proposition de Berep bi](https://docs.google.com/document/d/15zJw9Wzn4Jno2NNYD-WUybp5C-Szs8rQnKJjuys5Nzg/edit)
 ## Calendrier
 * [Calendrier](https://calendar.google.com/calendar/r?cid=OXUwZHJsYXZnYTloY2RiaTkxcTNvcG81OWtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
-## Equipe : Team 10
-[equipe10-pbacces](https://app.slack.com/client/TPYJT09S8/CR9MKB942/details/members)
+## Carnet de produit
+* [Poduit Backlog](https://docs.google.com/spreadsheets/d/1NgknyqXva7BKmyaLQFCeTj-WVXe1LCThY8ICEA4PhHA/edit#gid=8)
