@@ -3,9 +3,9 @@
 ## Equipe
 <table>
 <tr><th>Name</th><th>Role</th><th>Contact</th></tr>
-<tr><td>Moustapha Awwalou DIOUF</td><td>Chef d'equipe</td>
+<tr><td>Moustapha Awwalou DIOUF</td><td>Product Owner, Developer, Tester</td>
 <td><a href="dioufawwalou@gmail.com">dioufawwalou@gmail.com</a></td></tr>
-<tr><td>Bouna TOP</td><td>Scrum Master</td>
+<tr><td>Bouna TOP</td><td>Scrum Master, Researcher</td>
 <td><a href="bouna0103@gmail.com">bouna0103@gmail.com</a></td></tr>
 </table>
 
