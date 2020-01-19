@@ -1,7 +1,13 @@
 ## Sujet
 **Berep bi**
 ## Equipe
-![](https://github.com/MoustaphaTEC/Image/blob/master/Capture.PNG)
+<table>
+<tr><th>Name</th><th>Role</th><th>Contact</th></tr>
+<tr><td>Moustapha Awwalou DIOUF</td><td>Chef d'equipe</td>
+<td><a href="dioufawwalou@gmail.com">dioufawwalou@gmail.com</a></td></tr>
+<tr><td>Bouna TOP</td><td>Scrum Master</td>
+<td><a href="bouna0103@gmail.com">bouna0103@gmail.com</a></td></tr>
+</table>
 
 ![](https://github.com/MoustaphaTEC/Team-10/blob/master/Image_10.jpg)
 ## La description
