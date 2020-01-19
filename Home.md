@@ -19,6 +19,7 @@ Berep bi une application qui permet aux voyageurs de suivre en temps réel le tr
 ## Carnet de produit
 * [Poduit Backlog](https://docs.google.com/spreadsheets/d/1NgknyqXva7BKmyaLQFCeTj-WVXe1LCThY8ICEA4PhHA/edit#gid=8)
 ## Architecture et design
+* [Architecture](https://github.com/MoustaphaTEC/Team-10/wiki/Architecture)
 
 ## Contenu
 
