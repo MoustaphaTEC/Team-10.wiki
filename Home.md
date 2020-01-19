@@ -16,6 +16,22 @@ Berep bi une application qui permet aux voyageurs de suivre en temps réel le tr
 
 ## Contenu
 
-Sprint 1
+### Sprint 1
 
-Sprint 1
+### Sprint 2
+
+### Sprint 3
+
+## Rubrique
+
+## Description du processus
+
+## Présentation
+
+## Les Communications
+> Slack & 
+> Whatsapp
+
+## Outils
+> Android Studio & 
+> Github
