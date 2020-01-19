@@ -3,7 +3,7 @@
 ## Equipe
 ![](https://github.com/MoustaphaTEC/Image/blob/master/Capture.PNG)
 
-
+![](https://github.com/MoustaphaTEC/Image/blob/master/Image_Groupe.jpg)
 ## La description
 Berep bi une application qui permet aux voyageurs de suivre en temps réel le trajet de leur bus, de le localiser, de prévoir son arrivée à l'arrêt de leur choix et des forums de discussions pour permettre aux voyageurs de donner des Informations instantanées sur la qualité de conduite du chauffeur ou sur la trajectoire qu'emprunte la ligne de transport.
 ## Proposition d'idée
