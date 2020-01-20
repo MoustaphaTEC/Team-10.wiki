@@ -31,8 +31,10 @@ Berep bi une application qui permet aux voyageurs de suivre en temps réel le tr
 
 ### Sprint 1
 * Sprint planning
-Sprint goal : US8
-* Sprint planning
+
+    Sprint goal : US8
+* Scrum
+* Sprint
 
 ### Sprint 2
 
