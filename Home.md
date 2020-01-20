@@ -22,6 +22,8 @@ Berep bi une application qui permet aux voyageurs de suivre en temps réel le tr
 > **Sprint 2** - 27 janvier au 03 février
 
 > **Sprint 3** - 03 février au 10 février
+
+> **10 heures / semaine / personne**
 ## Carnet de produit
 * [Poduit Backlog](https://docs.google.com/spreadsheets/d/1NgknyqXva7BKmyaLQFCeTj-WVXe1LCThY8ICEA4PhHA/edit#gid=8)
 ## Architecture et design
@@ -32,9 +34,15 @@ Berep bi une application qui permet aux voyageurs de suivre en temps réel le tr
 ### Sprint 1
 * Sprint planning
 
-    Sprint goal : US8,US7
+    Sprint goal : US 8 (Connexion), 7 (Inscription du client) et 9 (Administrateur)
 * Scrum
+
+     En ligne sur slack
 * Sprint démo - vidéo et apk(ou équivalent)
+
+  [apk](http://)
+
+  [vidéo](http://)
 * Spring rétrospective
 
 ### Sprint 2
