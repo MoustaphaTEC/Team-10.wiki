@@ -1,1 +1,1 @@
-class
+* [https://github.com/MoustaphaTEC/Team-10/wiki/Architecture](Architecture)
