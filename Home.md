@@ -45,17 +45,44 @@ Berep bi une application qui permet aux voyageurs de suivre en temps réel le tr
   [vidéo](http://)
 * Spring rétrospective
 
+    US implantees :
+
+    Nombre de US implantées versus planifies :
+
+    Quels sont les problèmes rencontres par l’équipe ?
+
+    Qu'est-ce que l’équipe fait bien ?
+
+    Qu'est-ce que l’équipe devrait améliorer ?
+
+    Qualité du Product Backlog
+
+    Burndown chart du sprint
+
+    Statistics de GitHub
+
 ### Sprint 2
+* Sprint planning
+
+* Scrum
+
+* Sprint démo - vidéo et apk(ou équivalent)
+
+* Spring rétrospective
 
 ### Sprint 3
+* Sprint planning
 
-## Rubrique
+* Scrum
 
+* Sprint démo - vidéo et apk(ou équivalent)
+
+* Spring rétrospective
 
 ## Description du processus
 
 
-## Présentation
+## Final Présentation
 
 
 ## Les Communications
