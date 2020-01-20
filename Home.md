@@ -1,4 +1,4 @@
-# Berep bi
+# Yoon Bi
 ## Team 10
 <table>
 <tr><th>Name</th><th>Role</th><th>Contact</th></tr>
@@ -12,7 +12,7 @@
 
 ![](https://github.com/MoustaphaTEC/Team-10/blob/master/Image_10.jpg)
 ## La description
-Berep bi une application qui permet aux voyageurs de suivre en temps réel le trajet de leur bus, de le localiser, de prévoir son arrivée à l'arrêt de leur choix et des forums de discussions pour permettre aux voyageurs de donner des Informations instantanées sur la qualité de conduite du chauffeur ou sur la trajectoire qu'emprunte la ligne de transport.
+Yoon Bi une application qui permet aux voyageurs de suivre en temps réel le trajet de leur bus, de le localiser, de prévoir son arrivée à l'arrêt de leur choix et des forums de discussions pour permettre aux voyageurs de donner des Informations instantanées sur la qualité de conduite du chauffeur ou sur la trajectoire qu'emprunte la ligne de transport.
 ## Proposition d'idée
 * [Proposition de Berep bi](https://docs.google.com/document/d/15zJw9Wzn4Jno2NNYD-WUybp5C-Szs8rQnKJjuys5Nzg/edit)
 ## Calendrier
