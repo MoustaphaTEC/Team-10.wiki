@@ -19,7 +19,7 @@ Berep bi une application qui permet aux voyageurs de suivre en temps réel le tr
 * [Calendrier](https://calendar.google.com/calendar/r?cid=OXUwZHJsYXZnYTloY2RiaTkxcTNvcG81OWtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 > **Sprint 1** - 02 janvier au 27 janvier
 
-> **Sprint 2** - 02 janvier au 03 février
+> **Sprint 2** - 27 janvier au 03 février
 
 > **Sprint 3** - 03 février au 10 février
 ## Carnet de produit
