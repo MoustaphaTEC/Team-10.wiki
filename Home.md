@@ -38,7 +38,7 @@ Yoon Bi une application qui permet aux voyageurs de suivre en temps réel le tra
 * Scrum
 
      
-[En ligne sur slack](https://docs.google.com/document/d/10hOB_1EctU4xq7YjPiEQM2BNjL2jrNliPZf7gC2AycI/edit)
+[lien vers le scrum](https://docs.google.com/document/d/10hOB_1EctU4xq7YjPiEQM2BNjL2jrNliPZf7gC2AycI/edit)
 * Sprint démo - vidéo et apk(ou équivalent)
 
   [apk](http://)
