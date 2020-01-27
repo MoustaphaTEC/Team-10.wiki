@@ -11,10 +11,13 @@
 </table>
 
 ![](https://github.com/MoustaphaTEC/Team-10/blob/master/Image_10.jpg)
-## La description
+
+## Description
 Yoon Bi une application qui permet aux voyageurs de suivre en temps réel le trajet de leur bus, de le localiser, de prévoir son arrivée à l'arrêt de leur choix, et de contribuer dans des forums de discussions pour permettre aux voyageurs de donner des informations instantanées sur la qualité de conduite du chauffeur ou sur la trajectoire qu'emprunte la ligne de transport.
+
 ## Proposition d'idée
 * [Proposition de Yoon Bi](https://docs.google.com/document/d/15zJw9Wzn4Jno2NNYD-WUybp5C-Szs8rQnKJjuys5Nzg/edit)
+
 ## Calendrier
 * [Calendrier](https://calendar.google.com/calendar/r?cid=OXUwZHJsYXZnYTloY2RiaTkxcTNvcG81OWtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 > **Sprint 1** - 02 janvier au 27 janvier
@@ -24,8 +27,10 @@ Yoon Bi une application qui permet aux voyageurs de suivre en temps réel le tra
 > **Sprint 3** - 03 février au 10 février
 
 > **10 heures / semaine / personne**
-## Carnet du produit
+
+## Cahier des charges
 * [Poduit Backlog](https://docs.google.com/spreadsheets/d/1NgknyqXva7BKmyaLQFCeTj-WVXe1LCThY8ICEA4PhHA/edit#gid=8)
+
 ## Architecture et design
 * [Schémas d'architecture et de conception](https://github.com/MoustaphaTEC/Team-10/wiki/Sch%C3%A9mas-d'architecture-et-de-conception)
 
@@ -85,14 +90,12 @@ Yoon Bi une application qui permet aux voyageurs de suivre en temps réel le tra
 
 ## Description du processus
 
-
 ## Final Présentation
 
+## Outils
 
-## Les Communications
 > Slack & 
 > Whatsapp
 
-## Outils
 > Android Studio & 
 > Github
