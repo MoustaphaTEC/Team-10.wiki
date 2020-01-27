@@ -39,14 +39,14 @@ Yoon Bi une application qui permet aux voyageurs de suivre en temps réel le tra
     Sprint goal : US 8 (Connexion), 7 (Inscription du client) et 9 (Administrateur)
 * Scrum
 
-     
-     [lien vers le scrum](https://docs.google.com/document/d/10hOB_1EctU4xq7YjPiEQM2BNjL2jrNliPZf7gC2AycI/edit)
+     [Lien vers le scrum](https://docs.google.com/document/d/10hOB_1EctU4xq7YjPiEQM2BNjL2jrNliPZf7gC2AycI/edit)
 
-* Sprint démo - vidéo et apk(ou équivalent)
+* Sprint démo 
 
   [apk](https://www.dropbox.com/h?preview=app-debug.apk)
 
   [vidéo](http://)
+
 * Spring rétrospective
 
     US implantees :
