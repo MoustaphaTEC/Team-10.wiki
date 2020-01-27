@@ -31,6 +31,8 @@ Yoon Bi une application qui permet aux voyageurs de suivre en temps réel le tra
 
 ## Contenu
 
+## Process
+
 ### Sprint 1
 * Sprint planning
 
