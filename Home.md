@@ -42,7 +42,7 @@ Yoon Bi une application qui permet aux voyageurs de suivre en temps réel le tra
 
 * Sprint démo - vidéo et apk(ou équivalent)
 
-  [apk](http://)
+  [apk](https://www.dropbox.com/h?preview=app-debug.apk)
 
   [vidéo](http://)
 * Spring rétrospective
