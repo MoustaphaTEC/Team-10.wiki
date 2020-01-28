@@ -54,22 +54,7 @@ Yoon Bi une application qui permet aux voyageurs de suivre en temps réel le tra
 
 * Spring rétrospective
 
-    US implantees :
-
-    Nombre de US implantées versus planifies :
-
-    Quels sont les problèmes rencontres par l’équipe ?
-
-    Qu'est-ce que l’équipe fait bien ?
-
-    Qu'est-ce que l’équipe devrait améliorer ?
-
-    Qualité du Product Backlog
-
-    Burndown chart du sprint
-
-    Statistics de GitHub
-
+    [Rétrospective Sprint 1](https://docs.google.com/document/d/1KYV3iwqQKLozX4XOA3nJAfKQPaeEKVgLwPTLU1fR4_U/edit?ts=5e2f695f)
 ### Sprint 2
 * Sprint planning
 
