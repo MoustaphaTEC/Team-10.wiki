@@ -6,8 +6,6 @@
 <td><a href="dioufawwalou@gmail.com">dioufawwalou@gmail.com</a></td></tr>
 <tr><td>Bouna TOP</td><td>Scrum Master, Researcher</td>
 <td><a href="bouna0103@gmail.com">bouna0103@gmail.com</a></td></tr>
-<tr><td>Moussa GASSAMA</td><td>Researcher</td>
-<td><a href="elhadjiMoussa.gassama7@gmail.com">elhadjiMoussa.gassama7@gmail.com</a></td></tr>
 </table>
 
 ![](https://github.com/MoustaphaTEC/Team-10/blob/master/Image_Team%2010b.jpg)
