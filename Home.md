@@ -10,7 +10,7 @@
 <td><a href="elhadjiMoussa.gassama7@gmail.com">elhadjiMoussa.gassama7@gmail.com</a></td></tr>
 </table>
 
-![](https://github.com/MoustaphaTEC/Team-10/blob/master/Image_10.jpg)
+![](https://github.com/MoustaphaTEC/Team-10/blob/master/Image_Team%2010b.jpg)
 
 ## Description
 Yoon Bi une application qui permet aux voyageurs de suivre en temps réel le trajet de leur bus, de le localiser, de prévoir son arrivée à l'arrêt de leur choix, et de contribuer dans des forums de discussions pour permettre aux voyageurs de donner des informations instantanées sur la qualité de conduite du chauffeur ou sur la trajectoire qu'emprunte la ligne de transport.
