@@ -55,13 +55,13 @@ Yoon Bi une application qui permet aux voyageurs de suivre en temps réel le tra
     [Rétrospective Sprint 1](https://docs.google.com/document/d/1KYV3iwqQKLozX4XOA3nJAfKQPaeEKVgLwPTLU1fR4_U/edit?ts=5e2f695f)
 ### Sprint 2
 * Sprint planning
-
+    Sprint goal : US 11 (Liste des Lignes), US12 (Trajets et Arrêts) et US 6 (Visuals Map)
 * Scrum
-
+   •En ligne sur Slack        
 * Sprint démo - vidéo et apk(ou équivalent)
-
+      •Vidéo                                                                                                            •Apk
 * Spring rétrospective
-
+      •Sprint 2 rétrospective 
 ### Sprint 3
 * Sprint planning
 
