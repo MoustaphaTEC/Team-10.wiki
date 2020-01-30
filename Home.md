@@ -59,14 +59,14 @@ Yoon Bi une application qui permet aux voyageurs de suivre en temps réel le tra
     **Sprint goal :** US 6 (Visuals Map), US 11 (Liste des Lignes) et US12 (Trajets et Arrêts)
 * Scrum
 
-        En ligne sur **Slack**        
+        # En ligne sur **Slack**        
 * Sprint démo - vidéo et apk(ou équivalent)
 
-        Vidéo                                                                                                            
-        Apk
+        # Vidéo                                                                                                            
+        # apk
 * Sprint rétrospective
 
-        Rétrospective Sprint 2 
+        # Rétrospective Sprint 2 
 ### Sprint 3
 * Sprint planning
 
