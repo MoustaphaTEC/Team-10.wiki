@@ -69,7 +69,8 @@ Yoon Bi une application qui permet aux voyageurs de suivre en temps réel le tra
         
 * Sprint rétrospective
 
-        [Rétrospective Sprint 2](https://docs.google.com/document/d/1lsXYE1CYg6AtUU3JlitMTeUvxXaiM24ahW57vmRcQQM/edit) 
+    [Rétrospective Sprint 2](https://docs.google.com/document/d/1lsXYE1CYg6AtUU3JlitMTeUvxXaiM24ahW57vmRcQQM/edit)
+ 
 ### Sprint 3
 * Sprint planning
 
