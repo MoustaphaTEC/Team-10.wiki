@@ -81,6 +81,8 @@ Yoon Bi une application qui permet aux voyageurs de suivre en temps réel le tra
 
 * Sprint démo - vidéo et apk(ou équivalent)
 
+   [Vidéo ](https://youtu.be/wejz1besz2s)
+
 * Spring rétrospective
 
      [Rétrospective Sprint 3](https://docs.google.com/document/d/1qhMpJOQixMzUoOg6AgRwe8EES6AeDOQpgYptezpuiY0/edit)      
