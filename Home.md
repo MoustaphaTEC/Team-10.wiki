@@ -77,7 +77,7 @@ Yoon Bi une application qui permet aux voyageurs de suivre en temps réel le tra
     **Sprint goal :** US 1 (Arrêts), US 2 (Forum), US 3 et US 4 (Trajets ou itinéraires), US 13 (Déconnexion)
 * Scrum
 
-      [Lien du scrum](https://docs.google.com/document/d/14td2eaQNv9oCl9dLinPiIoYSVpmtqYX9PXFUuqfnWIE/edit)
+    [Lien du scrum](https://docs.google.com/document/d/14td2eaQNv9oCl9dLinPiIoYSVpmtqYX9PXFUuqfnWIE/edit)
 
 * Sprint démo - vidéo et apk(ou équivalent)
 
